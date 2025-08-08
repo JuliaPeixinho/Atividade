@@ -9,6 +9,11 @@ border-radius: 10px;
 
 }
 
+ol,ul{
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    
+}
+
 h1,h2{
 color: rgb(201, 86, 86);
 text-align: center;
